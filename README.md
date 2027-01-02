@@ -6,7 +6,7 @@
 
 > A curated list of awesome MongoDB resources, libraries, tools and applications
 
-Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,788 | 🐛 102 | 📅 2026-09-02 list thing. Feel free to improve this list by [contributing](CONTRIBUTING.md)!
+Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 563,036 | 🐛 101 | 📅 2026-09-02 list thing. Feel free to improve this list by [contributing](CONTRIBUTING.md)!
 
 ## Table of Contents
 
@@ -92,12 +92,12 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,788 |
 
 ### Tutorials
 
-* [Sharded Cluster with Docker Compose](https://github.com/minhhungit/mongodb-cluster-docker-compose) ⭐ 558 | 🐛 3 | 🌐 Shell | 📅 2025-05-23
+* [Sharded Cluster with Docker Compose](https://github.com/minhhungit/mongodb-cluster-docker-compose) ⭐ 557 | 🐛 3 | 🌐 Shell | 📅 2025-05-23
 * [Deploy a Highly-Available MongoDB Replica Set on AWS](https://eladnava.com/deploy-a-highly-available-mongodb-replica-set-on-aws/)
 
 ### More
 
-* [MongoDB source code](https://github.com/mongodb/mongo) ⭐ 28,806 | 🐛 53 | 🌐 C++ | 📅 2026-12-03
+* [MongoDB source code](https://github.com/mongodb/mongo) ⭐ 28,849 | 🐛 58 | 🌐 C++ | 📅 2026-12-31
 * [MongoDB University](https://learn.mongodb.com/) - Certifications and free online courses
 * [MongoDB 101 by Academy 3T](https://studio3t.com/academy/) - Free and self-paced MongoDB courses for beginners
 
@@ -109,17 +109,17 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,788 |
 
 ### C
 
-* [mongo-c-driver](https://github.com/mongodb/mongo-c-driver) ⭐ 884 | 🐛 11 | 🌐 C | 📅 2026-12-02 - Official C driver
+* [mongo-c-driver](https://github.com/mongodb/mongo-c-driver) ⭐ 885 | 🐛 11 | 🌐 C | 📅 2026-12-30 - Official C driver
 
 ### C++
 
-* [mongo-cxx-driver](https://github.com/mongodb/mongo-cxx-driver) ⭐ 1,108 | 🐛 1 | 🌐 C++ | 📅 2026-12-02 - Official C++ driver
+* [mongo-cxx-driver](https://github.com/mongodb/mongo-cxx-driver) ⭐ 1,111 | 🐛 2 | 🌐 C++ | 📅 2026-12-30 - Official C++ driver
 
 ### C#/.NET
 
-* [mongo-csharp-driver](https://github.com/mongodb/mongo-csharp-driver) ⭐ 3,246 | 🐛 26 | 🌐 C# | 📅 2026-12-02 - Official C# driver
-* [FluentStorage](https://github.com/robinrodricks/FluentStorage) ⭐ 466 | 🐛 17 | 🌐 C# | 📅 2026-10-23 - .NET polycloud storage framework which provides a unified API across 15+ providers, including MongoDB GridFS
-* [mongo-efcore-provider](https://github.com/mongodb/mongo-efcore-provider) ⭐ 396 | 🐛 8 | 🌐 C# | 📅 2026-12-02 - Official Entity Framework (EF) Core provider for MongoDB
+* [mongo-csharp-driver](https://github.com/mongodb/mongo-csharp-driver) ⭐ 3,246 | 🐛 23 | 🌐 C# | 📅 2026-12-31 - Official C# driver
+* [FluentStorage](https://github.com/robinrodricks/FluentStorage) ⭐ 470 | 🐛 18 | 🌐 C# | 📅 2026-12-31 - .NET polycloud storage framework which provides a unified API across 15+ providers, including MongoDB GridFS
+* [mongo-efcore-provider](https://github.com/mongodb/mongo-efcore-provider) ⭐ 397 | 🐛 11 | 🌐 C# | 📅 2026-12-29 - Official Entity Framework (EF) Core provider for MongoDB
 * [MongoRepository](https://github.com/RobThree/MongoRepository) ⚠️ Archived - Repository abstraction layer on top of the C# driver
 
 ### D
@@ -128,28 +128,28 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,788 |
 
 ### Dart
 
-* [mongo\_dart](https://github.com/mongo-dart/mongo_dart) ⭐ 456 | 🐛 36 | 🌐 Dart | 📅 2026-10-10 - Community Dart driver
+* [mongo\_dart](https://github.com/mongo-dart/mongo_dart) ⭐ 456 | 🐛 37 | 🌐 Dart | 📅 2026-10-10 - Community Dart driver
 
 ### Delphi
 
-* [Alcinoe](https://github.com/MagicFoundation/Alcinoe) ⭐ 1,135 | 🐛 42 | 🌐 Pascal | 📅 2026-12-02 - Library for Delphi that includes a MongoDB client
+* [Alcinoe](https://github.com/MagicFoundation/Alcinoe) ⭐ 1,135 | 🐛 42 | 🌐 Pascal | 📅 2026-12-29 - Library for Delphi that includes a MongoDB client
 * [TMongoWire](https://github.com/stijnsanders/TMongoWire) ⭐ 104 | 🐛 6 | 🌐 Pascal | 📅 2026-03-05 - Minimal community Delphi driver
 
 ### Elixir
 
 * [mongodb](https://github.com/kobil-systems/mongodb) ⚠️ Archived - Community Elixir driver
 * [mongodb\_ecto](https://github.com/kobil-systems/mongodb_ecto) ⭐ 378 | 🐛 24 | 🌐 Elixir | 📅 2026-11-17 - Adapter for the Ecto database wrapper
-* [elixir-mongodb-driver](https://github.com/zookzook/elixir-mongodb-driver) ⭐ 270 | 🐛 10 | 🌐 Elixir | 📅 2026-11-29 - Community Elixir driver
+* [elixir-mongodb-driver](https://github.com/zookzook/elixir-mongodb-driver) ⭐ 269 | 🐛 14 | 🌐 Elixir | 📅 2026-12-25 - Community Elixir driver
 
 ### Erlang
 
-* [mongodb-erlang](https://github.com/comtihon/mongodb-erlang) ⭐ 351 | 🐛 65 | 🌐 Erlang | 📅 2026-08-05 - Community Erlang driver
+* [mongodb-erlang](https://github.com/comtihon/mongodb-erlang) ⭐ 352 | 🐛 66 | 🌐 Erlang | 📅 2026-12-29 - Community Erlang driver
 
 ### Go
 
-* [mongo-go-driver](https://github.com/mongodb/mongo-go-driver) ⭐ 8,549 | 🐛 19 | 🌐 Go | 📅 2026-12-02 - Official Go driver
-* [mgo](https://github.com/globalsign/mgo) ⭐ 1,957 | 🐛 65 | 🌐 Go | 📅 2021-10-29 - Community Go driver
-* [Bongo](https://github.com/go-bongo/bongo) ⭐ 489 | 🐛 14 | 🌐 Go | 📅 2021-01-01 - ODM based on mgo
+* [mongo-go-driver](https://github.com/mongodb/mongo-go-driver) ⭐ 8,540 | 🐛 29 | 🌐 Go | 📅 2027-01-01 - Official Go driver
+* [mgo](https://github.com/globalsign/mgo) ⭐ 1,954 | 🐛 65 | 🌐 Go | 📅 2021-10-29 - Community Go driver
+* [Bongo](https://github.com/go-bongo/bongo) ⭐ 489 | 🐛 15 | 🌐 Go | 📅 2021-01-01 - ODM based on mgo
 * [bsonic](https://github.com/kyle-williams-1/bsonic) ⭐ 3 | 🐛 0 | 🌐 Go | 📅 2026-02-22 - Parse Lucene-style query syntax into BSON filters for MongoDB
 
 ### Haskell
@@ -158,35 +158,35 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,788 |
 
 ### Java
 
-* [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) ⭐ 2,665 | 🐛 39 | 🌐 Java | 📅 2026-12-01 - Official Java driver
-* [Spring Data MongoDB](https://github.com/spring-projects/spring-data-mongodb) ⭐ 1,683 | 🐛 319 | 🌐 Java | 📅 2026-11-26 - Spring based, object-document support and repositories
-* [Morphia](https://github.com/MorphiaOrg/morphia) ⭐ 1,675 | 🐛 68 | 🌐 Java | 📅 2026-12-03 - Java ODM
+* [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) ⭐ 2,667 | 🐛 43 | 🌐 Java | 📅 2026-12-17 - Official Java driver
+* [Spring Data MongoDB](https://github.com/spring-projects/spring-data-mongodb) ⭐ 1,685 | 🐛 326 | 🌐 Java | 📅 2026-12-18 - Spring based, object-document support and repositories
+* [Morphia](https://github.com/MorphiaOrg/morphia) ⭐ 1,674 | 🐛 43 | 🌐 Java | 📅 2027-01-02 - Java ODM
 * [Jongo](https://github.com/bguerout/jongo) ⭐ 584 | 🐛 11 | 🌐 Java | 📅 2026-12-02 - Query in Java as in Mongo shell
 * [Hibernate OGM](https://github.com/hibernate/hibernate-ogm) ⚠️ Archived - The power and simplicity of JPA for NoSQL datastores
-* [Mongojack](https://github.com/mongojack/mongojack) ⭐ 276 | 🐛 55 | 🌐 Java | 📅 2026-11-25 - Based on Jackson, allows you to easily handle your mongo objects as POJOs
-* [Morphium](https://github.com/sboesebeck/morphium) ⭐ 64 | 🐛 57 | 🌐 Java | 📅 2026-12-01 - Java ODM and caching layer
+* [Mongojack](https://github.com/mongojack/mongojack) ⭐ 277 | 🐛 54 | 🌐 Java | 📅 2026-12-31 - Based on Jackson, allows you to easily handle your mongo objects as POJOs
+* [Morphium](https://github.com/sboesebeck/morphium) ⭐ 65 | 🐛 48 | 🌐 Java | 📅 2027-01-02 - Java ODM and caching layer
 
 ### JavaScript
 
-* [Meteor](https://github.com/meteor/meteor) ⭐ 44,786 | 🐛 438 | 🌐 JavaScript | 📅 2026-12-03 - Real-time/reactive client-server framework based on MongoDB, with lots of features
-* [Mongoose](https://github.com/Automattic/mongoose) ⭐ 27,457 | 🐛 213 | 🌐 JavaScript | 📅 2026-12-03 - Node.js asynchronous ODM
-* [node-mongodb-native](https://github.com/mongodb/node-mongodb-native) ⭐ 10,179 | 🐛 38 | 🌐 TypeScript | 📅 2026-12-02 - Official Node.js driver
-* [CASL Mongoose](https://github.com/stalniy/casl/tree/master/packages/casl-mongoose) ⭐ 7,127 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-03 - Permissions management library integrated with Mongoose
-* [MERN (mern-starter)](https://github.com/Hashnode/mern-starter) ⭐ 5,129 | 🐛 57 | 🌐 JavaScript | 📅 2023-02-02 - Full stack based on MongoDB, Express, React and Node.js
+* [Meteor](https://github.com/meteor/meteor) ⭐ 44,774 | 🐛 465 | 🌐 JavaScript | 📅 2026-12-30 - Real-time/reactive client-server framework based on MongoDB, with lots of features
+* [Mongoose](https://github.com/Automattic/mongoose) ⭐ 27,437 | 🐛 352 | 🌐 JavaScript | 📅 2027-01-01 - Node.js asynchronous ODM
+* [node-mongodb-native](https://github.com/mongodb/node-mongodb-native) ⭐ 10,178 | 🐛 36 | 🌐 TypeScript | 📅 2027-01-01 - Official Node.js driver
+* [CASL Mongoose](https://github.com/stalniy/casl/tree/master/packages/casl-mongoose) ⭐ 7,146 | 🐛 22 | 🌐 TypeScript | 📅 2027-01-02 - Permissions management library integrated with Mongoose
+* [MERN (mern-starter)](https://github.com/Hashnode/mern-starter) ⭐ 5,126 | 🐛 57 | 🌐 JavaScript | 📅 2023-02-02 - Full stack based on MongoDB, Express, React and Node.js
 * [MEAN.JS](https://github.com/meanjs/mean) ⚠️ Archived - Full stack based on MongoDB, Express, AngularJS, and Node.js
-* [Typegoose](https://github.com/typegoose/typegoose) ⭐ 2,312 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-02 - Define Mongoose models using TypeScript classes
+* [Typegoose](https://github.com/typegoose/typegoose) ⭐ 2,315 | 🐛 20 | 🌐 TypeScript | 📅 2026-12-30 - Define Mongoose models using TypeScript classes
 * [connect-mongo](https://github.com/jdesboeufs/connect-mongo) ⭐ 1,968 | 🐛 9 | 🌐 TypeScript | 📅 2025-12-04 - MongoDB session store for Connect and Express written in Typescript.
 * [Camo](https://github.com/scottwrobinson/camo) ⭐ 552 | 🐛 59 | 🌐 JavaScript | 📅 2026-04-02 - Class-based ES6 ODM for Mongo-like databases
-* [deno\_mongo](https://github.com/denodrivers/mongo) ⭐ 511 | 🐛 48 | 🌐 TypeScript | 📅 2025-03-14 - Community Deno driver
+* [deno\_mongo](https://github.com/denodrivers/mongo) ⭐ 510 | 🐛 48 | 🌐 TypeScript | 📅 2025-03-14 - Community Deno driver
 * [Neuledge](https://github.com/neuledge/engine-js) ⚠️ Archived - Universal schema-based ORM with multi-state representation for entities
-* [mongration](https://github.com/awapps/mongration) ⭐ 86 | 🐛 14 | 🌐 JavaScript | 📅 2024-03-20 - Node.js migration framework
+* [mongration](https://github.com/awapps/mongration) ⭐ 85 | 🐛 14 | 🌐 JavaScript | 📅 2024-03-20 - Node.js migration framework
 * [Monarch ORM](https://github.com/monarch-orm/monarch) ⭐ 35 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-05 - Type-safe ODM for MongoDB with complete type inference
-* [MongoMQ2](https://github.com/morris/mongomq2) ⭐ 21 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-18 - A general-purpose message and event queuing library for MongoDB
+* [MongoMQ2](https://github.com/morris/mongomq2) ⭐ 21 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-06 - A general-purpose message and event queuing library for MongoDB
 
 ### Kotlin
 
-* [driver-kotlin-coroutine](https://github.com/mongodb/mongo-java-driver/tree/master/driver-kotlin-coroutine) ⭐ 2,665 | 🐛 39 | 🌐 Java | 📅 2026-12-01 - Official Kotlin driver
-* [kmongo](https://github.com/Litote/kmongo) ⭐ 766 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-18 - Kotlin toolkit based on the Java driver
+* [driver-kotlin-coroutine](https://github.com/mongodb/mongo-java-driver/tree/master/driver-kotlin-coroutine) ⭐ 2,667 | 🐛 43 | 🌐 Java | 📅 2026-12-17 - Official Kotlin driver
+* [kmongo](https://github.com/Litote/kmongo) ⭐ 763 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-18 - Kotlin toolkit based on the Java driver
 
 ### Lisp
 
@@ -198,13 +198,13 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,788 |
 
 ### PHP
 
-* [laravel-mongodb](https://github.com/mongodb/laravel-mongodb) ⭐ 7,057 | 🐛 46 | 🌐 PHP | 📅 2026-12-02 - Official Eloquent model and query builder for Laravel
-* [Doctrine MongoDB ODM](https://github.com/doctrine/mongodb-odm) ⭐ 1,097 | 🐛 106 | 🌐 PHP | 📅 2026-12-01 and [MongoDB ODM Bundle for Symfony](https://github.com/doctrine/DoctrineMongoDBBundle) ⭐ 383 | 🐛 14 | 🌐 PHP | 📅 2026-12-01 - Fully featured ORM with Symfony integration
-* [PHP Driver](https://github.com/mongodb/mongo-php-driver) ⭐ 925 | 🐛 3 | 🌐 PHP | 📅 2026-12-02 - Official PHP driver
+* [laravel-mongodb](https://github.com/mongodb/laravel-mongodb) ⭐ 7,048 | 🐛 56 | 🌐 PHP | 📅 2026-12-31 - Official Eloquent model and query builder for Laravel
+* [Doctrine MongoDB ODM](https://github.com/doctrine/mongodb-odm) ⭐ 1,095 | 🐛 111 | 🌐 PHP | 📅 2027-01-01 and [MongoDB ODM Bundle for Symfony](https://github.com/doctrine/DoctrineMongoDBBundle) ⭐ 383 | 🐛 15 | 🌐 PHP | 📅 2027-01-01 - Fully featured ORM with Symfony integration
+* [PHP Driver](https://github.com/mongodb/mongo-php-driver) ⭐ 927 | 🐛 8 | 🌐 PHP | 📅 2026-12-21 - Official PHP driver
 * [mongo-php-adapter](https://github.com/alcaeus/mongo-php-adapter) ⭐ 464 | 🐛 0 | 🌐 PHP | 📅 2025-07-29 - Adapter for applications using `ext-mongo`
-* [yii-mongodb](https://github.com/yiisoft/yii2-mongodb) ⭐ 327 | 🐛 46 | 🌐 PHP | 📅 2026-11-20 - Yii 2 MongoDB extension
-* [MongoDB Bundle](https://github.com/facile-it/mongodb-bundle) ⭐ 38 | 🐛 7 | 🌐 PHP | 📅 2026-12-02 - Integration of the official library with Symfony, without ORM
-* [opentelemetry php auto-mongodb](https://github.com/opentelemetry-php/contrib-auto-mongodb) ⭐ 2 | 🐛 0 | 🌐 PHP | 📅 2026-11-14 - Automatic monitoring of MongoDB commands with OpenTelemetry
+* [yii-mongodb](https://github.com/yiisoft/yii2-mongodb) ⭐ 328 | 🐛 12 | 🌐 PHP | 📅 2026-12-30 - Yii 2 MongoDB extension
+* [MongoDB Bundle](https://github.com/facile-it/mongodb-bundle) ⭐ 38 | 🐛 7 | 🌐 PHP | 📅 2026-12-28 - Integration of the official library with Symfony, without ORM
+* [opentelemetry php auto-mongodb](https://github.com/opentelemetry-php/contrib-auto-mongodb) ⭐ 2 | 🐛 0 | 🌐 PHP | 📅 2026-12-27 - Automatic monitoring of MongoDB commands with OpenTelemetry
 
 ### PowerShell
 
@@ -212,34 +212,34 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,788 |
 
 ### Python
 
-* [PyMongo](https://github.com/mongodb/mongo-python-driver) ⭐ 4,363 | 🐛 10 | 🌐 Python | 📅 2026-12-02 - Official Python driver
-* [MongoEngine](https://github.com/MongoEngine/mongoengine) ⭐ 4,342 | 🐛 321 | 🌐 Python | 📅 2026-09-06 - ODM on top of PyMongo
-* [Beanie](https://github.com/roman-right/beanie) ⭐ 2,713 | 🐛 77 | 🌐 Python | 📅 2026-11-28 - Asynchronous ODM based on [Motor](https://motor.readthedocs.io/en/stable/) and [Pydantic](https://pydantic-docs.helpmanual.io/), which supports migrations out of the box
-* [Motor](https://github.com/mongodb/motor) ⭐ 2,524 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Official non-blocking Python driver for Tornado or asyncio
-* [Djongo](https://github.com/nesdis/djongo) ⭐ 1,913 | 🐛 356 | 🌐 Python | 📅 2026-10-06 - MongoDB connector for Django compatible with Django ORM
-* [ODMantic](https://github.com/art049/odmantic) ⭐ 1,174 | 🐛 118 | 🌐 Python | 📅 2026-05-19 - Asynchronous ODM on top of pydantic
-* [TxMongo](https://github.com/twisted/txmongo) ⭐ 339 | 🐛 10 | 🌐 Python | 📅 2026-11-22 - Twisted's MongoDB driver
+* [PyMongo](https://github.com/mongodb/mongo-python-driver) ⭐ 4,360 | 🐛 11 | 🌐 Python | 📅 2027-01-01 - Official Python driver
+* [MongoEngine](https://github.com/MongoEngine/mongoengine) ⭐ 4,346 | 🐛 326 | 🌐 Python | 📅 2026-09-06 - ODM on top of PyMongo
+* [Beanie](https://github.com/roman-right/beanie) ⭐ 2,722 | 🐛 3 | 🌐 Python | 📅 2026-12-25 - Asynchronous ODM based on [Motor](https://motor.readthedocs.io/en/stable/) and [Pydantic](https://pydantic-docs.helpmanual.io/), which supports migrations out of the box
+* [Motor](https://github.com/mongodb/motor) ⭐ 2,522 | 🐛 1 | 🌐 Python | 📅 2026-12-21 - Official non-blocking Python driver for Tornado or asyncio
+* [Djongo](https://github.com/nesdis/djongo) ⭐ 1,908 | 🐛 357 | 🌐 Python | 📅 2026-10-06 - MongoDB connector for Django compatible with Django ORM
+* [ODMantic](https://github.com/art049/odmantic) ⭐ 1,177 | 🐛 119 | 🌐 Python | 📅 2026-05-19 - Asynchronous ODM on top of pydantic
+* [TxMongo](https://github.com/twisted/txmongo) ⭐ 339 | 🐛 8 | 🌐 Python | 📅 2026-12-08 - Twisted's MongoDB driver
 * [Mongo-Thingy](https://github.com/numberly/mongo-thingy) ⭐ 69 | 🐛 9 | 🌐 Python | 📅 2026-04-13 - Powerful schema-less ODM for MongoDB and Python (sync + async)
 * [AtlasQ](https://github.com/certego/AtlasQ) ⭐ 7 | 🐛 5 | 🌐 Python | 📅 2026-03-24 - MongoDB Atlas Search wrapper with MongoEngine syntax
 
 ### R
 
-* [mongolite](https://github.com/jeroen/mongolite) ⭐ 290 | 🐛 78 | 🌐 C | 📅 2026-07-20 - Fast and simple client for R
+* [mongolite](https://github.com/jeroen/mongolite) ⭐ 289 | 🐛 78 | 🌐 C | 📅 2026-12-08 - Fast and simple client for R
 * [mdbplyr](https://github.com/pbosetti/mdbplyr) ⭐ 1 | 🐛 0 | 🌐 R | 📅 2026-07-10 - Build MongoDB queries and aggregations as if you were using `dplyr`, no more head-crushing JSON fights!
 
 ### Ruby
 
-* [Mongoid](https://github.com/mongodb/mongoid) ⭐ 3,903 | 🐛 276 | 🌐 Ruby | 📅 2026-12-03 - ODM framework
-* [mongo-ruby-driver](https://github.com/mongodb/mongo-ruby-driver) ⭐ 1,424 | 🐛 20 | 🌐 Ruby | 📅 2026-11-30 - Official Ruby driver
+* [Mongoid](https://github.com/mongodb/mongoid) ⭐ 3,901 | 🐛 271 | 🌐 Ruby | 📅 2026-12-21 - ODM framework
+* [mongo-ruby-driver](https://github.com/mongodb/mongo-ruby-driver) ⭐ 1,424 | 🐛 17 | 🌐 Ruby | 📅 2026-12-17 - Official Ruby driver
 
 ### Rust
 
-* [mongodb-rust-driver](https://github.com/mongodb/mongo-rust-driver) ⭐ 1,519 | 🐛 12 | 🌐 Rust | 📅 2026-12-01 - Official Rust driver
+* [mongodb-rust-driver](https://github.com/mongodb/mongo-rust-driver) ⭐ 1,520 | 🐛 26 | 🌐 Rust | 📅 2026-12-31 - Official Rust driver
 
 ### Scala
 
-* [driver-scala](https://github.com/mongodb/mongo-java-driver/tree/master/driver-scala) ⭐ 2,665 | 🐛 39 | 🌐 Java | 📅 2026-12-01 - Official Scala driver
-* [ReactiveMongo](https://github.com/ReactiveMongo/ReactiveMongo) ⭐ 853 | 🐛 11 | 🌐 Scala | 📅 2026-11-28 - Non-blocking Scala driver
+* [driver-scala](https://github.com/mongodb/mongo-java-driver/tree/master/driver-scala) ⭐ 2,667 | 🐛 43 | 🌐 Java | 📅 2026-12-17 - Official Scala driver
+* [ReactiveMongo](https://github.com/ReactiveMongo/ReactiveMongo) ⭐ 851 | 🐛 10 | 🌐 Scala | 📅 2026-12-26 - Non-blocking Scala driver
 * [Spark-MongoDB](https://github.com/Stratio/Spark-MongoDB) ⚠️ Archived - Read/write data with Spark SQL
 
 ### Smalltalk
@@ -248,19 +248,19 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,788 |
 
 ### Swift
 
-* [MongoKitten](https://github.com/orlandos-nl/MongoKitten) ⭐ 755 | 🐛 25 | 🌐 Swift | 📅 2026-11-10 - Community asynchronous Swift driver
+* [MongoKitten](https://github.com/orlandos-nl/MongoKitten) ⭐ 754 | 🐛 26 | 🌐 Swift | 📅 2026-11-10 - Community asynchronous Swift driver
 * [MongoSwift](https://github.com/mongodb/mongo-swift-driver) ⚠️ Archived - Official MongoDB Swift driver (discontinued)
 
 ## Tools
 
 ### Administration
 
-* [mtools](https://github.com/rueckstiess/mtools) ⭐ 1,953 | 🐛 2 | 🌐 Python | 📅 2026-10-22 - Collection of scripts to set up test environments and visualize log files
-* [nginx-gridfs](https://github.com/mdirolf/nginx-gridfs) ⭐ 783 | 🐛 54 | 🌐 C | 📅 2013-12-10 - Nginx module for serving files from GridFS
+* [mtools](https://github.com/rueckstiess/mtools) ⭐ 1,953 | 🐛 4 | 🌐 Python | 📅 2026-10-22 - Collection of scripts to set up test environments and visualize log files
+* [nginx-gridfs](https://github.com/mdirolf/nginx-gridfs) ⭐ 782 | 🐛 54 | 🌐 C | 📅 2013-12-10 - Nginx module for serving files from GridFS
 * [mgob](https://github.com/stefanprodan/mgob) ⚠️ Archived - Full-featured MongoDB dockerized backup agent
 * [mongodb-tools](https://github.com/jwilder/mongodb-tools) ⚠️ Archived - Three neat Python scripts to work with collections and indexes
-* [mongoctl](https://github.com/mongolab/mongoctl) ⭐ 178 | 🐛 13 | 🌐 Python | 📅 2020-03-12 - Manage MongoDB servers and replica sets using JSON configurations
-* [MongoRescue](https://github.com/YigitCittan/mongorescue) ⭐ 8 | 🐛 13 | 🌐 Go | 📅 2026-11-27 - Backup and disaster recovery tool streaming archives to local or S3 storage, with embedded dashboard, continuous PITR, and age encryption
+* [mongoctl](https://github.com/mongolab/mongoctl) ⭐ 177 | 🐛 13 | 🌐 Python | 📅 2020-03-12 - Manage MongoDB servers and replica sets using JSON configurations
+* [MongoRescue](https://github.com/YigitCittan/mongorescue) ⭐ 7 | 🐛 14 | 🌐 Go | 📅 2026-12-25 - Backup and disaster recovery tool streaming archives to local or S3 storage, with embedded dashboard, continuous PITR, and age encryption
 * [pt-mongodb-query-digest](https://www.percona.com/doc/percona-toolkit/LATEST/pt-mongodb-query-digest.html) - Aggregates queries from query profiler and reports query usage statistics
 * [pt-mongodb-summary](https://www.percona.com/doc/percona-toolkit/LATEST/pt-mongodb-summary.html) - MongoDB cluster status overview command line tool
 
@@ -273,7 +273,7 @@ Services:
 
 ### Data
 
-* [OLake](https://github.com/datazip-inc/olake) ⭐ 2,566 | 🐛 279 | 🌐 Go | 📅 2026-12-03 - Open-source MongoDB to Apache Iceberg replication using change streams or oplog CDC, with parallel full loads. Written in Go
+* [OLake](https://github.com/datazip-inc/olake) ⭐ 3,134 | 🐛 276 | 🌐 Go | 📅 2026-12-31 - Open-source MongoDB to Apache Iceberg replication using change streams or oplog CDC, with parallel full loads. Written in Go
 * [mongo-connector](https://github.com/yougov/mongo-connector) ⭐ 1,869 | 🐛 262 | 🌐 Python | 📅 2024-03-27 - Streaming replication to Elasticsearch, Solr, or MongoDB
 * [mongo-hadoop](https://github.com/mongodb/mongo-hadoop) ⚠️ Archived - Hadoop connector
 * [mongo\_fdw](https://github.com/EnterpriseDB/mongo_fdw) ⭐ 343 | 🐛 21 | 🌐 C | 📅 2026-11-25 - PostgreSQL foreign data wrapper
@@ -288,18 +288,18 @@ Services:
 * [Helm Chart](https://github.com/helm/charts/tree/master/stable/mongodb) ⚠️ Archived
 * [chef-mongodb](https://github.com/edelight/chef-mongodb) ⚠️ Archived - Chef cookbook
 * [ansible-role-mongodb](https://github.com/UnderGreen/ansible-role-mongodb) ⭐ 347 | 🐛 34 | 🌐 Python | 📅 2024-04-16 - Ansible role
-* [puppet-mongodb](https://github.com/voxpupuli/puppet-mongodb) ⭐ 91 | 🐛 69 | 🌐 Ruby | 📅 2026-11-04 - Puppet module (formerly puppetlabs-mongodb)
+* [puppet-mongodb](https://github.com/voxpupuli/puppet-mongodb) ⭐ 90 | 🐛 69 | 🌐 Ruby | 📅 2026-11-04 - Puppet module (formerly puppetlabs-mongodb)
 * [DockerHub Official Docker Image](https://hub.docker.com/_/mongo/)
 
 ### Desktop
 
 * [MongoHub](https://github.com/jeromelebel/MongoHub-Mac) ⭐ 2,413 | 🐛 87 | 🌐 Objective-C | 📅 2021-05-04 - Mac native client
-* [Compass](https://github.com/mongodb-js/compass) ⭐ 1,509 | 🐛 42 | 🌐 TypeScript | 📅 2026-12-03 - Free Cross-platform GUI from MongoDB
-* [MongoDB MCP Server](https://github.com/mongodb-js/mongodb-mcp-server) ⭐ 1,169 | 🐛 28 | 🌐 TypeScript | 📅 2026-12-03 - Official Model Context Protocol server for interacting with MongoDB databases and MongoDB Atlas
-* [DocKit](https://github.com/geek-fun/dockit) ⭐ 1,152 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-03 - Open-source MongoDB GUI client with built-in Data AI Agent for natural language queries, collection management, and import/export. Cross-platform (Tauri + Vue 3).
+* [Compass](https://github.com/mongodb-js/compass) ⭐ 1,518 | 🐛 60 | 🌐 TypeScript | 📅 2027-01-02 - Free Cross-platform GUI from MongoDB
+* [MongoDB MCP Server](https://github.com/mongodb-js/mongodb-mcp-server) ⭐ 1,178 | 🐛 53 | 🌐 TypeScript | 📅 2026-12-31 - Official Model Context Protocol server for interacting with MongoDB databases and MongoDB Atlas
+* [DocKit](https://github.com/geek-fun/dockit) ⭐ 1,153 | 🐛 23 | 🌐 TypeScript | 📅 2027-01-01 - Open-source MongoDB GUI client with built-in Data AI Agent for natural language queries, collection management, and import/export. Cross-platform (Tauri + Vue 3).
 * [WebDB](https://github.com/WebDB-App/app) ⭐ 330 | 🐛 25 | 🌐 TypeScript | 📅 2025-06-10 – Web-based and open-source "efficient database IDE". Provides ERDs, data generators, an AI assistant, a NoSQL structure manager, a time machine, auto-completion and more
-* [MQLens](https://github.com/mqlens/mqlens-mongodb) ⭐ 62 | 🐛 45 | 🌐 TypeScript | 📅 2026-12-03 - Free, native, cross-platform GUI with all auth modes, TLS/SSH/SOCKS5, aggregation explain plans, schema analysis, GridFS, embedded mongosh and an optional AI query assistant; encrypted credentials, zero telemetry
-* [Tabularis MongoDB plugin](https://github.com/TabularisDB/tabularis-mongodb-plugin) ⭐ 2 | 🐛 1 | 🌐 Rust | 📅 2026-11-13 - MongoDB support for the Tabularis desktop client, including collection browsing, document queries and aggregation pipelines
+* [MQLens](https://github.com/mqlens/mqlens-mongodb) ⭐ 64 | 🐛 27 | 🌐 TypeScript | 📅 2027-01-01 - Free, native, cross-platform GUI with all auth modes, TLS/SSH/SOCKS5, aggregation explain plans, schema analysis, GridFS, embedded mongosh and an optional AI query assistant; encrypted credentials, zero telemetry
+* [Tabularis MongoDB plugin](https://github.com/TabularisDB/tabularis-mongodb-plugin) ⭐ 2 | 🐛 2 | 🌐 Rust | 📅 2026-12-29 - MongoDB support for the Tabularis desktop client, including collection browsing, document queries and aggregation pipelines
 * [MongoDB for VS Code](https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode) - Connect to MongoDB and prototype queries from VS Code
 
 Services:
@@ -317,15 +317,15 @@ Services:
 
 ### Development
 
-* [Keploy](https://github.com/keploy/keploy) ⭐ 20,078 | 🐛 833 | 🌐 Go | 📅 2026-12-03 - Records real MongoDB query results and replays them as mocks in tests, without a running database
-* [Variety](https://github.com/variety/variety) ⭐ 1,760 | 🐛 43 | 🌐 JavaScript | 📅 2026-08-20 - Schema analyzer: see what fields are in your collection and what's their content
-* [migrate-mongo](https://github.com/seppevs/migrate-mongo) ⭐ 1,032 | 🐛 19 | 🌐 JavaScript | 📅 2026-04-15 - Database migration tool
-* [Mongo Seeding](https://github.com/pkosiec/mongo-seeding) ⭐ 559 | 🐛 5 | 🌐 TypeScript | 📅 2025-04-24 - Node.js library, CLI and Docker image for populating databases using JS and JSON files
-* [VS Code Extension](https://github.com/mongodb-js/vscode) ⭐ 361 | 🐛 32 | 🌐 TypeScript | 📅 2026-12-03
+* [Keploy](https://github.com/keploy/keploy) ⭐ 20,512 | 🐛 978 | 🌐 Go | 📅 2027-01-01 - Records real MongoDB query results and replays them as mocks in tests, without a running database
+* [Variety](https://github.com/variety/variety) ⭐ 1,761 | 🐛 43 | 🌐 JavaScript | 📅 2026-08-20 - Schema analyzer: see what fields are in your collection and what's their content
+* [migrate-mongo](https://github.com/seppevs/migrate-mongo) ⭐ 1,034 | 🐛 19 | 🌐 JavaScript | 📅 2026-04-15 - Database migration tool
+* [Mongo Seeding](https://github.com/pkosiec/mongo-seeding) ⭐ 558 | 🐛 6 | 🌐 TypeScript | 📅 2025-04-24 - Node.js library, CLI and Docker image for populating databases using JS and JSON files
+* [VS Code Extension](https://github.com/mongodb-js/vscode) ⭐ 361 | 🐛 31 | 🌐 TypeScript | 📅 2026-12-21
 * [mgodatagen](https://github.com/feliixx/mgodatagen) ⭐ 329 | 🐛 8 | 🌐 Go | 📅 2024-12-11 - Random data generator
 * [sql-to-mongo-db-query-converter](https://github.com/vincentrussell/sql-to-mongo-db-query-converter) ⭐ 319 | 🐛 22 | 🌐 Java | 📅 2025-11-17 - Query converter from SQL to MongoDB
-* [Mongo Playground](https://github.com/feliixx/mongoplayground) ⭐ 191 | 🐛 17 | 🌐 Go | 📅 2025-09-23 - Online query playground
-* [Argon](https://github.com/argon-lab/argon) ⭐ 182 | 🐛 8 | 🌐 Go | 📅 2026-12-02 - Git-style branching, time travel, and merge; create disposable database sandboxes for tests and AI agents
+* [Mongo Playground](https://github.com/feliixx/mongoplayground) ⭐ 189 | 🐛 17 | 🌐 Go | 📅 2025-09-23 - Online query playground
+* [Argon](https://github.com/argon-lab/argon) ⭐ 187 | 🐛 13 | 🌐 Go | 📅 2027-01-01 - Git-style branching, time travel, and merge; create disposable database sandboxes for tests and AI agents
 * [Mongoeye](https://github.com/mongoeye/mongoeye) ⭐ 171 | 🐛 2 | 🌐 Go | 📅 2022-05-16 - Schema and data analyzer: explore data in your collections
 * [C# Analyzer](https://github.com/mongodb/mongo-csharp-analyzer) ⭐ 30 | 🐛 1 | 🌐 C# | 📅 2026-05-29 - View the MongoDB Query API equivalents of your builder expressions in Visual Studio
 
@@ -336,11 +336,11 @@ Services:
 
 ### Monitoring
 
-* [Percona Monitoring and Management](https://github.com/percona/pmm) ⭐ 1,147 | 🐛 229 | 🌐 Go | 📅 2026-12-03 - Free and open-source platform for managing and monitoring databases performances
+* [Percona Monitoring and Management](https://github.com/percona/pmm) ⭐ 1,164 | 🐛 323 | 🌐 TypeScript | 📅 2027-01-02 - Free and open-source platform for managing and monitoring databases performances
 * [nagios-plugin-mongodb](https://github.com/mzupan/nagios-plugin-mongodb) ⭐ 342 | 🐛 96 | 🌐 Python | 📅 2025-11-03 - Nagios plugin (in Python)
 * [mongotail](https://github.com/mrsarm/mongotail) ⭐ 202 | 🐛 2 | 🌐 Python | 📅 2025-06-09 - Log all MongoDB queries in a "tail"able way
-* [mongo-munin](https://github.com/erh/mongo-munin) ⭐ 143 | 🐛 8 | 🌐 Python | 📅 2012-02-24 - Collection of Munin plugins
-* [SolidPing](https://github.com/fclairamb/solidping) ⭐ 76 | 🐛 5 | 🌐 Go | 📅 2026-12-03 - Self-hosted uptime monitor with a MongoDB ping check and alerting
+* [mongo-munin](https://github.com/erh/mongo-munin) ⚠️ Archived - Collection of Munin plugins
+* [SolidPing](https://github.com/fclairamb/solidping) ⭐ 107 | 🐛 3 | 🌐 Go | 📅 2027-01-02 - Self-hosted uptime monitor with a MongoDB ping check and alerting
 
 Services:
 
@@ -351,11 +351,11 @@ Services:
 
 > 💡 These tools are not necessarily made for MongoDB in particular, but support it.
 
-* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,801 | 🐛 637 | 🌐 TypeScript | 📅 2026-12-03 - Open-source Firebase alternative
-* [Tooljet](https://github.com/ToolJet/ToolJet) ⭐ 41,349 | 🐛 953 | 🌐 HTML | 📅 2026-12-03 - Open-source Retool alternative
-* [Appsmith](https://github.com/appsmithorg/appsmith) ⭐ 41,343 | 🐛 4,498 | 🌐 TypeScript | 📅 2026-12-03 - Open-source Retool alternative
-* [Budibase](https://github.com/Budibase/budibase) ⭐ 28,465 | 🐛 307 | 🌐 TypeScript | 📅 2026-12-03 - Open-source Retool alternative
-* [ILLA Builder](https://github.com/illacloud/illa-builder) ⭐ 12,370 | 🐛 44 | 🌐 TypeScript | 📅 2026-12-03 - Open-source Retool alternative
+* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 59,671 | 🐛 551 | 🌐 TypeScript | 📅 2027-01-02 - Open-source Firebase alternative
+* [Tooljet](https://github.com/ToolJet/ToolJet) ⭐ 41,448 | 🐛 1,046 | 🌐 HTML | 📅 2027-01-02 - Open-source Retool alternative
+* [Appsmith](https://github.com/appsmithorg/appsmith) ⭐ 41,437 | 🐛 4,502 | 🌐 TypeScript | 📅 2027-01-02 - Open-source Retool alternative
+* [Budibase](https://github.com/Budibase/budibase) ⭐ 28,513 | 🐛 313 | 🌐 TypeScript | 📅 2027-01-01 - Open-source Retool alternative
+* [ILLA Builder](https://github.com/illacloud/illa-builder) ⭐ 12,378 | 🐛 43 | 🌐 TypeScript | 📅 2026-12-29 - Open-source Retool alternative
 
 Services:
 
@@ -364,15 +364,15 @@ Services:
 
 ### Shell
 
-* [mongosh](https://github.com/mongodb-js/mongosh) ⭐ 402 | 🐛 36 | 🌐 TypeScript | 📅 2026-12-03 - Official command-line client
-* [MongoDB Atlas CLI](https://github.com/mongodb/mongodb-atlas-cli) ⭐ 190 | 🐛 5 | 🌐 Go | 📅 2026-12-03 - Official Atlas API command-line client
-* [masume](https://github.com/masumedb/masume) ⭐ 109 | 🐛 0 | 🌐 Go | 📅 2026-11-10 - Keyboard-first terminal database client with AI chat and an MCP server
+* [mongosh](https://github.com/mongodb-js/mongosh) ⭐ 404 | 🐛 40 | 🌐 TypeScript | 📅 2027-01-01 - Official command-line client
+* [MongoDB Atlas CLI](https://github.com/mongodb/mongodb-atlas-cli) ⭐ 189 | 🐛 10 | 🌐 Go | 📅 2027-01-01 - Official Atlas API command-line client
+* [masume](https://github.com/masumedb/masume) ⭐ 110 | 🐛 0 | 🌐 Go | 📅 2026-12-09 - Keyboard-first terminal database client with AI chat and an MCP server
 
 ### Web
 
-* [mongo-express](https://github.com/mongo-express/mongo-express) ⭐ 5,988 | 🐛 168 | 🌐 JavaScript | 📅 2026-12-01 - Web-based admin interface built with Express
+* [mongo-express](https://github.com/mongo-express/mongo-express) ⭐ 5,985 | 🐛 173 | 🌐 JavaScript | 📅 2027-01-01 - Web-based admin interface built with Express
 * [adminMongo](https://github.com/mrvautin/adminMongo) ⚠️ Archived - Web-based user interface to handle connections and databases needs
-* [Mongoku](https://github.com/huggingface/Mongoku) ⭐ 1,427 | 🐛 42 | 🌐 Svelte | 📅 2026-11-16 - MongoDB client for the web
+* [Mongoku](https://github.com/huggingface/Mongoku) ⭐ 1,430 | 🐛 44 | 🌐 Svelte | 📅 2026-12-16 - MongoDB client for the web
 * [Rockmongo](https://github.com/iwind/rockmongo) ⚠️ Archived - PHPMyAdmin for MongoDB, sort of
 * [mongoadmin](https://github.com/thomasst/mongoadmin) ⭐ 251 | 🐛 8 | 🌐 Java | 📅 2017-11-30 - Admin interface built with Django
 
@@ -384,20 +384,20 @@ Services:
 
 Those open-source applications have MongoDB somewhere in their stack:
 
-* [NodeBB](https://github.com/NodeBB/NodeBB) ⭐ 15,255 | 🐛 112 | 🌐 JavaScript | 📅 2026-12-03 - Node.js based forum software ("built for the modern web")
-* [Reaction](https://github.com/reactioncommerce/reaction) ⭐ 12,393 | 🐛 96 | 🌐 JavaScript | 📅 2026-03-01 - Event-driven, real-time commerce platform built with ES6
-* [Leanote](https://github.com/leanote/leanote) ⭐ 11,664 | 🐛 517 | 🌐 JavaScript | 📅 2023-11-27 - Evernote clone built with Go
-* [CodeCombat](https://github.com/codecombat/codecombat) ⭐ 8,590 | 🐛 338 | 🌐 JavaScript | 📅 2026-11-21 - Multiplayer programming game for learning how to code
-* [Countly](https://github.com/countly/countly-server) ⭐ 5,930 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-03 - Mobile & web analytics and marketing platform built with Node.js
-* [SaaS Boilerplate](https://github.com/async-labs/saas) ⭐ 4,535 | 🐛 19 | 🌐 TypeScript | 📅 2025-03-21 - Boilerplate for SaaS products, built with TypeScript, React and Express
-* [Errbit](https://github.com/errbit/errbit) ⭐ 4,269 | 🐛 195 | 🌐 Ruby | 📅 2026-12-02 - A Ruby on Rails based tool for collecting and managing errors from other applications.
+* [NodeBB](https://github.com/NodeBB/NodeBB) ⭐ 15,268 | 🐛 117 | 🌐 JavaScript | 📅 2027-01-02 - Node.js based forum software ("built for the modern web")
+* [Reaction](https://github.com/reactioncommerce/reaction) ⭐ 12,386 | 🐛 96 | 🌐 JavaScript | 📅 2026-03-01 - Event-driven, real-time commerce platform built with ES6
+* [Leanote](https://github.com/leanote/leanote) ⭐ 11,659 | 🐛 517 | 🌐 JavaScript | 📅 2023-11-27 - Evernote clone built with Go
+* [CodeCombat](https://github.com/codecombat/codecombat) ⭐ 8,592 | 🐛 336 | 🌐 JavaScript | 📅 2026-12-16 - Multiplayer programming game for learning how to code
+* [Countly](https://github.com/countly/countly-server) ⭐ 5,926 | 🐛 32 | 🌐 JavaScript | 📅 2027-01-01 - Mobile & web analytics and marketing platform built with Node.js
+* [SaaS Boilerplate](https://github.com/async-labs/saas) ⭐ 4,538 | 🐛 19 | 🌐 TypeScript | 📅 2025-03-21 - Boilerplate for SaaS products, built with TypeScript, React and Express
+* [Errbit](https://github.com/errbit/errbit) ⭐ 4,266 | 🐛 211 | 🌐 Ruby | 📅 2027-01-02 - A Ruby on Rails based tool for collecting and managing errors from other applications.
 * [uptime](https://github.com/fzaninotto/uptime) ⚠️ Archived - Remote monitoring application built with Node.js and Bootstrap
-* [WildDuck Mail Server](https://github.com/nodemailer/wildduck) ⭐ 2,115 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-30 - Scalable high availability email server that uses MongoDB for email storage
-* [GrandNode](https://github.com/grandnode/grandnode) ⚠️ Archived - Multi-platform e-commerce shopping cart built with ASP.NET
-* [FactorJS](https://github.com/fiction-com/factor) ⭐ 1,470 | 🐛 0 | 🌐 TypeScript | 📅 2025-10-16 - JavaScript CMS built with Mongoose
-* [BookCars](https://github.com/aelassas/bookcars) ⭐ 645 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 - Cross-platform, customizable and cost-efficient car rental management application
-* [Unchained Engine](https://github.com/unchainedshop/unchained) ⭐ 205 | 🐛 56 | 🌐 TypeScript | 📅 2026-12-02 - Headless GraphQL e-commerce framework for Node.js
-* [LastSaaS](https://github.com/jonradoff/lastsaas) ⭐ 187 | 🐛 2 | 🌐 Go | 📅 2026-11-18 - Open-source SaaS platform foundation with multi-tenant auth, Stripe billing, and MCP server, built with Go and MongoDB
+* [WildDuck Mail Server](https://github.com/nodemailer/wildduck) ⭐ 2,114 | 🐛 15 | 🌐 JavaScript | 📅 2027-01-01 - Scalable high availability email server that uses MongoDB for email storage
+* [FactorJS](https://github.com/fiction-com/factor) ⭐ 1,472 | 🐛 0 | 🌐 TypeScript | 📅 2025-10-16 - JavaScript CMS built with Mongoose
+* [GrandNode](https://github.com/grandnode/grandnode2) ⭐ 1,345 | 🐛 11 | 🌐 C# | 📅 2027-01-02 - Multi-store e-commerce platform built with ASP.NET Core
+* [BookCars](https://github.com/aelassas/bookcars) ⭐ 655 | 🐛 0 | 🌐 TypeScript | 📅 2027-01-01 - Cross-platform, customizable and cost-efficient car rental management application
+* [Unchained Engine](https://github.com/unchainedshop/unchained) ⭐ 205 | 🐛 57 | 🌐 TypeScript | 📅 2027-01-01 - Headless GraphQL e-commerce framework for Node.js
+* [LastSaaS](https://github.com/jonradoff/lastsaas) ⭐ 199 | 🐛 4 | 🌐 Go | 📅 2026-11-18 - Open-source SaaS platform foundation with multi-tenant auth, Stripe billing, and MCP server, built with Go and MongoDB
 
 ## License
 
@@ -407,4 +407,4 @@ To the extent possible under law, [Guillaume Gelin](https://github.com/ramnes) h
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
